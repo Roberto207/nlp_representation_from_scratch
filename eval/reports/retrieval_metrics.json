@@ -1,0 +1,3913 @@
+{
+  "static_choice": "word2vec",
+  "corpus_size": 50,
+  "n_queries": 22,
+  "fit_latency_s": 10.877837638001438,
+  "metrics": {
+    "bow": {
+      "recall@1": 0.45454545454545453,
+      "recall@3": 0.7272727272727273,
+      "recall@5": 0.8181818181818182,
+      "mrr": 0.6088821892393321
+    },
+    "tfidf": {
+      "recall@1": 0.7727272727272727,
+      "recall@3": 0.9545454545454546,
+      "recall@5": 1.0,
+      "mrr": 0.8575757575757575
+    },
+    "static_word2vec": {
+      "recall@1": 0.5454545454545454,
+      "recall@3": 0.7272727272727273,
+      "recall@5": 0.7727272727272727,
+      "mrr": 0.6614083285135917
+    },
+    "contextual": {
+      "recall@1": 0.18181818181818182,
+      "recall@3": 0.3181818181818182,
+      "recall@5": 0.4090909090909091,
+      "mrr": 0.2966581447511143
+    }
+  },
+  "per_query": [
+    {
+      "query": "indenização do seguro obrigatório DPVAT por invalidez permanente do segurado",
+      "relevant_doc_ids": [
+        "AC1TJMG.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "Pet128TSE5.txt",
+            "score": 0.3610194345698931
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.35825453222978837
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.28492374872308274
+          },
+          {
+            "doc_id": "EDEDARR208420135040232.txt",
+            "score": 0.2840528671113567
+          },
+          {
+            "doc_id": "ED1TJAC.txt",
+            "score": 0.2812930882534124
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.2803701113207825
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.2777829951397035
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.2776632773714951
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.26608077415274944
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.2658370841345004
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.5370638538755503
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.12507767127368924
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.10393189309816177
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.09914681276972033
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.09015885286458011
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.07967067564446342
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.07821304964514622
+          },
+          {
+            "doc_id": "EDEDARR208420135040232.txt",
+            "score": 0.07615900597628532
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.07552500570618577
+          },
+          {
+            "doc_id": "Pet128TSE5.txt",
+            "score": 0.07364843937909077
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.790717601776123
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.7190443277359009
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.7147862315177917
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.7118622660636902
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.6982557773590088
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.6919097900390625
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.6890861392021179
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.6867090463638306
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.683489978313446
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.6820831298828125
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.37714147567749023
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.33677253127098083
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.3245581090450287
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.3140709400177002
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.3060191869735718
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.3014514744281769
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.29903295636177063
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.27936264872550964
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.2784103453159332
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.2673432528972626
+          }
+        ]
+      }
+    },
+    {
+      "query": "obrigatoriedade de participação do Ministério Público em processo que envolve pessoa incapaz",
+      "relevant_doc_ids": [
+        "AC2.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.5686640920839791
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.47179109583643647
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.45366636644456104
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.4500644731720191
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.44939762040925857
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.43741770743999536
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.4351917531866264
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.43468012187501776
+          },
+          {
+            "doc_id": "AIAgRAgI6193ARAGUARIMG.txt",
+            "score": 0.42010041282988186
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.4186487040236362
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.3338232340401882
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.20092198324978378
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.18149748726485834
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.1751572662113577
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.17399070354654592
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.17365207670335944
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.16880658580458865
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.16523014811608813
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.16157024378917959
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.1606832126057298
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.8719714283943176
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.8260012269020081
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.8220438361167908
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.8210477232933044
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.8173249959945679
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.8137969970703125
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.8112496733665466
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.8071860074996948
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.8066896796226501
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.8010867834091187
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.6344271898269653
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.5693528652191162
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.5550569295883179
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.5437114238739014
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.5407092571258545
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.5327795147895813
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.5024502873420715
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.4987782835960388
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.4970817565917969
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.48005980253219604
+          }
+        ]
+      }
+    },
+    {
+      "query": "inconstitucionalidade de norma distrital sobre ocupação de área pública por vício de competência",
+      "relevant_doc_ids": [
+        "ADI2TJDFT.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.5740883961211528
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5506648493279339
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.5353813781886846
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.5344552724781751
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.5282802164305792
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.5184795585474695
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.5162477491021211
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.5159491788823013
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.5149059981950047
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.4989178253257204
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.3825974419487953
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.2387863293672278
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.22155615929407013
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.19995144392920539
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.19658939633475161
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.19432483363158914
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.19357211550955555
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.1921125597376484
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.1899482720957551
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.18923535482700446
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.8713873624801636
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.8356525301933289
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.791313111782074
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.787047266960144
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.770298957824707
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.7697933316230774
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.7690749168395996
+          },
+          {
+            "doc_id": "airr801422012.txt",
+            "score": 0.7614868879318237
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.7588981986045837
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.7577717304229736
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.6498820185661316
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.6353508830070496
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5954943895339966
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.5401867032051086
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.5283092260360718
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.5243408679962158
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.4936103820800781
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.49033135175704956
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.48894473910331726
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.4841531217098236
+          }
+        ]
+      }
+    },
+    {
+      "query": "competência exclusiva do governador para propor lei que altera remuneração de servidores",
+      "relevant_doc_ids": [
+        "adi3767.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.46798095695583347
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.4314459729860519
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.4204854090874794
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.4192413168049547
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.4122511541760189
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.41194557958719585
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.4115100953253924
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4095274959413633
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.40928460068411937
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.4076744491144907
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.20109785907422545
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.19546944616252385
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.15339931139795285
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.15092446325429518
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.14928040794583308
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.13952634983816198
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.1364986993482299
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.1364536609321941
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.13537824005513477
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.13495106832120282
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.8895752429962158
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.8593711256980896
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.8434319496154785
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.8301973938941956
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.8293634653091431
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.8286105394363403
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.8267061710357666
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.8135555386543274
+          },
+          {
+            "doc_id": "airr801422012.txt",
+            "score": 0.8117243647575378
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.8097460269927979
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5138757228851318
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.49123114347457886
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.48842838406562805
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.48601797223091125
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.46075111627578735
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.45108798146247864
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.4508458077907562
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.44949987530708313
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.39678335189819336
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.37804916501045227
+          }
+        ]
+      }
+    },
+    {
+      "query": "interrupção e religamento do fornecimento de água por concessionária de serviço público",
+      "relevant_doc_ids": [
+        "Ag10000170733596001.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.5420519209532104
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.5230560755960786
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.5200604672927702
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5172993208017472
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.5109124228301589
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.5017916538036431
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.4973393089423041
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.4956129319965004
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.49425187679622373
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.49319281986287633
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.3664734779867525
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.16633648819536206
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.15682259968163983
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.15659778169945635
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.1562078323839837
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.14465582563607737
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.14434254314582418
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.1416491120606588
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.14162485025882887
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.14141857137632866
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.8130383491516113
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.8100472688674927
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.8078768253326416
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.8019459247589111
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.8017973303794861
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.7946807146072388
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.7923440337181091
+          },
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.7896832823753357
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.7880460023880005
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.7874725461006165
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.4134497046470642
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.39405012130737305
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.37938398122787476
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.368126779794693
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.35814687609672546
+          },
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.3442312777042389
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.3363408148288727
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.3271591365337372
+          },
+          {
+            "doc_id": "AIRR3999520145020086.txt",
+            "score": 0.31393951177597046
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.3006047308444977
+          }
+        ]
+      }
+    },
+    {
+      "query": "manutenção de medidas protetivas de urgência em caso de violência contra a mulher",
+      "relevant_doc_ids": [
+        "Ag10105170208398001.txt",
+        "AgCr10582160008758001.txt",
+        "HC340624SP.txt",
+        "lei11340.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.6854320096320863
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.625067945860939
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.6047993769698715
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.6033684507550142
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.5761932384027704
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.5623638936493668
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.5562573345334174
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.5415116877298921
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.538304522315146
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.5365016944021157
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.5538643042785556
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.5519444236997313
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.48801601760108015
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.4039118619656868
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.24305179408876246
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.23106380950917027
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.21942136694408304
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.21640352620468417
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.215820402586383
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.21503207317387574
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.8684532046318054
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.8660991787910461
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.8535699248313904
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.8060834407806396
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.783154308795929
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.7472542524337769
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.7447122931480408
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.7423568964004517
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.740566611289978
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.7401672601699829
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.6915007829666138
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.6228429675102234
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.5424866080284119
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4129820168018341
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.3550351560115814
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.35342004895210266
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.34357574582099915
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.31918904185295105
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.3099788725376129
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.30484887957572937
+          }
+        ]
+      }
+    },
+    {
+      "query": "valor da indenização por dano moral decorrente de inscrição indevida em cadastro de inadimplentes",
+      "relevant_doc_ids": [
+        "AgRgSTJ1.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.5484468038365751
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.5149851242290221
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.5079610598064986
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.5021032481097444
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.48311405000722946
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.47997666346825346
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.4796181000059279
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.47602591842317676
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4737638618730403
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.47327456638882665
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.32370338936016235
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.22895971965537237
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.20212026522729715
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.17060844926474691
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.165525859191502
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.16221091767718931
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.16124741396311532
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.15959218922149448
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.15444778001944978
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.15433197026340603
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.8246970772743225
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.8022132515907288
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.7993229627609253
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.795754611492157
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.7823903560638428
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.7809537649154663
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.77303147315979
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.7716118693351746
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.7713789343833923
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.7624222040176392
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.5081398487091064
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.4667591154575348
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.45892852544784546
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.44943514466285706
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.41953733563423157
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.40982142090797424
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.3774609863758087
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.3757212162017822
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.35377052426338196
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.34657788276672363
+          }
+        ]
+      }
+    },
+    {
+      "query": "competência da justiça federal para julgar crime de associação para o tráfico internacional de drogas",
+      "relevant_doc_ids": [
+        "AgRgSTJ2.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.5128475759695483
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.5064687291068225
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.48160384660282946
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.4695947274202304
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.4689245666484978
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.46472859076299955
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.46294680952568756
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.4609196679044141
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.45926611411086127
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.4572623851673008
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.2944333264909792
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.2179759395168672
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.19284730181508974
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.19072133964530225
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.18431797356010948
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.18338415165795183
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.18237739034492917
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.18012936149495498
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.17808556327220823
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.1767570610772778
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.8318488001823425
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.8112098574638367
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.8088832497596741
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.8055659532546997
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.8042351603507996
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.8041022419929504
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.8035081624984741
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.802710235118866
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.7979254722595215
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.7942072749137878
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.5433662533760071
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5130131244659424
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.5115994215011597
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4794740080833435
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.47165319323539734
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.47142693400382996
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.4650421440601349
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.45025694370269775
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.4281913936138153
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.4266397953033447
+          }
+        ]
+      }
+    },
+    {
+      "query": "veiculação de propaganda partidária em rádio e televisão fora do prazo permitido",
+      "relevant_doc_ids": [
+        "EDAgRgTSE2.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.40570468105194185
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.3995086120910795
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.37915839419170916
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.37625625775574645
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.3761262923196305
+          },
+          {
+            "doc_id": "ED1TJAC.txt",
+            "score": 0.36824388190796364
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.3681126150260886
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.3631443776682582
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.363011880325394
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.36049615697004156
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.25888792698544677
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.14708328406906984
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.13803393485900528
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.1294140690470424
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.10930722827822067
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.1026039466970974
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.10028601540063886
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.09916110935346173
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.09657385617296625
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.09630936827706665
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.8547548651695251
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.8465872406959534
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.8419023156166077
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.8377935290336609
+          },
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.8376314640045166
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.8341520428657532
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.8336774110794067
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.8323797583580017
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.8318398594856262
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.8281803727149963
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.4410356283187866
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.4214547872543335
+          },
+          {
+            "doc_id": "Pet128TSE5.txt",
+            "score": 0.3655276596546173
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.30804818868637085
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.3014049530029297
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.2968633472919464
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.2909385859966278
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.2855706214904785
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.28447961807250977
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.2824167311191559
+          }
+        ]
+      }
+    },
+    {
+      "query": "responsabilidade subsidiária de ente público por débitos trabalhistas de empresa terceirizada",
+      "relevant_doc_ids": [
+        "AIRR15708820115050222.txt",
+        "airr801422012.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4643313395310413
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.46340125006980337
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.44109011600932546
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.43266615305567874
+          },
+          {
+            "doc_id": "airr801422012.txt",
+            "score": 0.4311686331829104
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.4307499454019119
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4257603523584657
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.4203157392881757
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.4096387211554268
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.40950479801469014
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.3679739601263894
+          },
+          {
+            "doc_id": "airr801422012.txt",
+            "score": 0.3170251607808123
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.14578137137148098
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.1425805434902926
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.14236643636566199
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.13249036125904984
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.1320680538275399
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.1295584518619698
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.1263627653786998
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.12621375298462248
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.8063336610794067
+          },
+          {
+            "doc_id": "airr801422012.txt",
+            "score": 0.8053659200668335
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.7496752142906189
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.7428221106529236
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.7304445505142212
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.7241175770759583
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.7237298488616943
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.7199090123176575
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.7198745608329773
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.7181233763694763
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.47167688608169556
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.44627341628074646
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4370696246623993
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.3962135910987854
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.37805843353271484
+          },
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.3517265021800995
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.34611058235168457
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.33475738763809204
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.3218781054019928
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.29698657989501953
+          }
+        ]
+      }
+    },
+    {
+      "query": "crime de deserção cometido por militar e prescrição da pretensão punitiva",
+      "relevant_doc_ids": [
+        "AP00000794920137060006.txt",
+        "AP00001441420167030203.txt",
+        "HC70000845920187000000.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.4315719432752118
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.41849867955925835
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.4117745580587762
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.3639740192897835
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.35586515256031
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.3515061509408346
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.3467082273033274
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.34179176925018667
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.339345828992193
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.3384478296066703
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.3606893514416603
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.3083377834964136
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.28448117095085595
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.15804472040499626
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.14621491330332895
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.13971222153194837
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.12818433833812248
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.12338792080657413
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.11756356095178681
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.10941772399620107
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.8578524589538574
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.8386579155921936
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.8212351202964783
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.8179593682289124
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.8021122813224792
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.8004122972488403
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.7961007356643677
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.7920877933502197
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.7901933789253235
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.7881122827529907
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.6117717027664185
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.5587989687919617
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.5244967937469482
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.5234338045120239
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.5106198787689209
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.5069703459739685
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5044797658920288
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.49966904520988464
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.48309090733528137
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.48128122091293335
+          }
+        ]
+      }
+    },
+    {
+      "query": "apresentação de documentos falsos para receber auxílio transporte militar",
+      "relevant_doc_ids": [
+        "AP00001415620157010201.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.33889809965766454
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.31608636671564716
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.3138694402395545
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.3137505454482892
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.30666666666666664
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.3027397717683994
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.3013396137147422
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.28396645408260485
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.2823173851012531
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.27196600024643786
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.24350333803681018
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.21138142016301342
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.19563091861214285
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.15452241950922463
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.1431166714411296
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.13004467801646316
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.1094778825060715
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.09924584665108252
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.09747491663696
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.09224941674924156
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.7743691802024841
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.765466034412384
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.742943525314331
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.7363602519035339
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.7308900356292725
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.721331775188446
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.7195541858673096
+          },
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.7055625915527344
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.702229917049408
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.7003536820411682
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.4624740481376648
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.4541069567203522
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.43652257323265076
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.4255618453025818
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.4186340868473053
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.4153340458869934
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.4097173810005188
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.399560809135437
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.3942875564098358
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.3879402279853821
+          }
+        ]
+      }
+    },
+    {
+      "query": "cessão de servidor público para exercer cargo em outro órgão do governo",
+      "relevant_doc_ids": [
+        "DespSEPLAGDF.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.4429240385103342
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.44256373904190266
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.42153102550812244
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.39903783117429253
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.3986285333809312
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.3875207175709973
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.3853345435441103
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.38338047311037926
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.38310305934238403
+          },
+          {
+            "doc_id": "ED1TJAC.txt",
+            "score": 0.38012579493704385
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.37521522371385874
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.1655241000319594
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.15331527064880504
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.14364270466896528
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.14307566702559948
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.1425831427511734
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.1402279301635092
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.13374063562009375
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.13352741001844604
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.13074991661519528
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.8369155526161194
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.8069429993629456
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.8011007905006409
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.7850104570388794
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.782627284526825
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.7821332216262817
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.7771994471549988
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.7729660868644714
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.7721012234687805
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.7712482213973999
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5453783869743347
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4840002954006195
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.4657675623893738
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.44396549463272095
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.437410444021225
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4079119563102722
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.39499399065971375
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.38430553674697876
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.38167819380760193
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.37482744455337524
+          }
+        ]
+      }
+    },
+    {
+      "query": "execução de multa diária por descumprimento de obrigação de fazer determinada em sentença",
+      "relevant_doc_ids": [
+        "ED1TJAC.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.5907923463911404
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.5604275563721548
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.5536518905777504
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.5473648201225756
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.5368328172571145
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.5343364132212313
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.5334570968612621
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.5289530121346266
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.5221816312757087
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.5206941213926957
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.29176800697798977
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.26738731487183104
+          },
+          {
+            "doc_id": "ED1TJAC.txt",
+            "score": 0.2565930230247777
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.24415956053865043
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.23567392402346876
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.2345197038513652
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.23404501143590073
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.23356236278156906
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.2331410449794993
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.23119891983753746
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.8554096221923828
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.838690996170044
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.8314870595932007
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.8279860615730286
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.8277235627174377
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.8270741701126099
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.8267241716384888
+          },
+          {
+            "doc_id": "AC2.txt",
+            "score": 0.8218106031417847
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.8186757564544678
+          },
+          {
+            "doc_id": "ED1TJAC.txt",
+            "score": 0.8164921998977661
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.5858004689216614
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.565091609954834
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.4899590313434601
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4826321601867676
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.46793365478515625
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.44381850957870483
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.44152647256851196
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.4304862916469574
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.4230579435825348
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.42208683490753174
+          }
+        ]
+      }
+    },
+    {
+      "query": "cláusula de rescisão de contrato de estágio de estudante",
+      "relevant_doc_ids": [
+        "Lei11788.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.7501103943593151
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.6778244892973333
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.6509121993273609
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.6459249550985374
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.6376293879911846
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.61768768856764
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.6103850418512137
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.6095787612913327
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.6094754403764474
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.6028885285000172
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.496513109948646
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.26737019374594057
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.2524804236922749
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.24403943602763384
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.24182822100615115
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.23855560717521737
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.23569527016628825
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.23366223599519598
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.23226155492163475
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.22822064024712224
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.7697595357894897
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.7227494716644287
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.7207503914833069
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.7181534767150879
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.7162290811538696
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.7102002501487732
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.7095147371292114
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.708912193775177
+          },
+          {
+            "doc_id": "airr801422012.txt",
+            "score": 0.7055706977844238
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.7001434564590454
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.6073779463768005
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.5447654724121094
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.43320757150650024
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.4310808479785919
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.42877236008644104
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4166331887245178
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.41083475947380066
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.40103673934936523
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.395051509141922
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.38539057970046997
+          }
+        ]
+      }
+    },
+    {
+      "query": "abertura de créditos suplementares no orçamento do governo do Distrito Federal",
+      "relevant_doc_ids": [
+        "LoaDF2018.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.570905468035089
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4962310313695221
+          },
+          {
+            "doc_id": "ED1TJAC.txt",
+            "score": 0.45103811741907335
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.44055110273678605
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.439569486133551
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.4364881259751498
+          },
+          {
+            "doc_id": "Pet128TSE5.txt",
+            "score": 0.43357031659075074
+          },
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.4326234955823954
+          },
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.431433485952956
+          },
+          {
+            "doc_id": "AP771420167080008PA.txt",
+            "score": 0.43124351455059917
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.2952125793667018
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.27082102852375023
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.17205270429225117
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.15380883769092432
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.15065996269674592
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.14888165519639934
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.14724943218097034
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.14304073245650062
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.142898115430583
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.14193435850378835
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.8894401788711548
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.8815141916275024
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.8745089173316956
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.8544521331787109
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.844828724861145
+          },
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.8433406949043274
+          },
+          {
+            "doc_id": "Pet128TSE5.txt",
+            "score": 0.8427404761314392
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.8298975825309753
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.8231654763221741
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.8218486905097961
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.7099448442459106
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.3977821469306946
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.3829350769519806
+          },
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.3828878402709961
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.3542619049549103
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.3294299840927124
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.3082294166088104
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.27969974279403687
+          },
+          {
+            "doc_id": "AIRR3999520145020086.txt",
+            "score": 0.26837611198425293
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.26517385244369507
+          }
+        ]
+      }
+    },
+    {
+      "query": "reclamação por descumprimento de decisão do Conselho da Justiça Federal",
+      "relevant_doc_ids": [
+        "Rcl3495STJ.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.5258958583119031
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.5152954033703105
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.5098440549478954
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.507681419763715
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.5066289841291896
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.5032800154051709
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.4957691269968929
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.4823814050301719
+          },
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.4778552908698884
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.4773547494591215
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.32459536030945574
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.2684389877831347
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.24357518358687533
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.2428610306063881
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.23988405401959398
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.23456377356042568
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.23159996908053235
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.22918234318106764
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.22555848525090205
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.21810110368492103
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.8157111406326294
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.8100252747535706
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.8085057735443115
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.8023455142974854
+          },
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.8021570444107056
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.7922439575195312
+          },
+          {
+            "doc_id": "ED1TJAC.txt",
+            "score": 0.7906178832054138
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.7867820262908936
+          },
+          {
+            "doc_id": "AIAgRAgI6193ARAGUARIMG.txt",
+            "score": 0.7828570008277893
+          },
+          {
+            "doc_id": "AgAIRR11889820145030011.txt",
+            "score": 0.7814290523529053
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.6009091734886169
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.5930776596069336
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.5425229072570801
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.5377821326255798
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.5270717740058899
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.5229280591011047
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.5150170922279358
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.506834864616394
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.502880871295929
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.4798692762851715
+          }
+        ]
+      }
+    },
+    {
+      "query": "restrição legal à propaganda de bebida alcoólica com alto teor alcoólico",
+      "relevant_doc_ids": [
+        "REsp1583083RS.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.33810172718544645
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.32012181952719504
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.30018500576191504
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.27881184381101193
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.2745371088642037
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.27373995647235994
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.273508765971914
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.27018489039954474
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.26666666666666666
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.263604711832788
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.3054944003056601
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.12827330740452433
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.12438654521169173
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.09058036052445538
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.07677394434979162
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.07003379960656872
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.06829692630713964
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.06776028426642813
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.06573998495348561
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.06556490181196213
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.7215196490287781
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.7178615927696228
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.7073530554771423
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.6972916722297668
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.6958519220352173
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.6935235261917114
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.6920556426048279
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.6915098428726196
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.6860870718955994
+          },
+          {
+            "doc_id": "AIAgRAgI6193ARAGUARIMG.txt",
+            "score": 0.6768341660499573
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.49074411392211914
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.4201633632183075
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.40635013580322266
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.37379583716392517
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.35750147700309753
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.33800432085990906
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.3228921592235565
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.30558037757873535
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.30313560366630554
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.29827171564102173
+          }
+        ]
+      }
+    },
+    {
+      "query": "pagamento de adicional de insalubridade e horas gastas no trajeto até o trabalho",
+      "relevant_doc_ids": [
+        "RR474820145230056.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.5048522793191665
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.48190859257585505
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.45364003911892176
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.44577544349349124
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.4437601569801833
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4375054655269751
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.43572924320774914
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.4337586733805481
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.42920543973141795
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.42122747269968724
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.24949549638313215
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.16160160780359512
+          },
+          {
+            "doc_id": "RR474820145230056.txt",
+            "score": 0.16121740148053268
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.1559334063030438
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.152857594534949
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.14893328373324916
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.1471607529352466
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.13073344722267222
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.13049954253203908
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.12966399285782954
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.8446214199066162
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.8270492553710938
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.8228430151939392
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.8218466639518738
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.8194281458854675
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.818947970867157
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.8161625266075134
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.815410315990448
+          },
+          {
+            "doc_id": "AP00001415620157010201.txt",
+            "score": 0.8021447062492371
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.8011165857315063
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.4325141906738281
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.3356381058692932
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.3317837417125702
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.3280341625213623
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.3224336802959442
+          },
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.27841031551361084
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.2508765161037445
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.23901106417179108
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.23395438492298126
+          },
+          {
+            "doc_id": "airr801422012.txt",
+            "score": 0.23349715769290924
+          }
+        ]
+      }
+    },
+    {
+      "query": "tomada de contas especial de recursos públicos repassados por convênio cultural",
+      "relevant_doc_ids": [
+        "TCU4687.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.4729668722042718
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.4488449467487799
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4404417438191025
+          },
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.43845849455942193
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.4380331570391423
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.4317194610409938
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.42145568242827613
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.4208279650129078
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.4195911230889436
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.41852334807585945
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.21016131486369577
+          },
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.20929678054669382
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.1991432040114778
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.15210870994561362
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.14546295677500892
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.14115602438773134
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.1400530947527959
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.13611409495917112
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.13532737196773995
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.13428062712786848
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "TCU4687.txt",
+            "score": 0.8102230429649353
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.8083521723747253
+          },
+          {
+            "doc_id": "ACORDAOTCU25052016.txt",
+            "score": 0.7789499759674072
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.7693744897842407
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.7686340808868408
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.7651108503341675
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.7643346190452576
+          },
+          {
+            "doc_id": "EDAgRgTSE2.txt",
+            "score": 0.7615094780921936
+          },
+          {
+            "doc_id": "REE5908TSE4.txt",
+            "score": 0.7590699791908264
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.755773663520813
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "Ag10000170733596001.txt",
+            "score": 0.4769246578216553
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4256330132484436
+          },
+          {
+            "doc_id": "AIRR3999520145020086.txt",
+            "score": 0.4112350344657898
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.4019504189491272
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.3877507448196411
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.38481032848358154
+          },
+          {
+            "doc_id": "AgRgTSE1.txt",
+            "score": 0.38423532247543335
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.37312963604927063
+          },
+          {
+            "doc_id": "EDEDARR208420135040232.txt",
+            "score": 0.35430559515953064
+          },
+          {
+            "doc_id": "AgRgTSE3.txt",
+            "score": 0.3540020287036896
+          }
+        ]
+      }
+    },
+    {
+      "query": "diferenças na complementação de aposentadoria de ex-ferroviário e competência para julgar",
+      "relevant_doc_ids": [
+        "EEDRR9715120105020002.txt",
+        "RR942006420095040028.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.4910965561103923
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.4846581881463999
+          },
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.48255265350937315
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.46040116286694016
+          },
+          {
+            "doc_id": "lei11340.txt",
+            "score": 0.4491221059821811
+          },
+          {
+            "doc_id": "LoaDF2018.txt",
+            "score": 0.4463143004033572
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.4429768236586562
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.4390881899180997
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.43487986943048446
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.433310575577469
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.40430349913297303
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.28019815994049896
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.1607098296281485
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.15505914310989805
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.15486413793170709
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.15413492923811042
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.1499091065021284
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.14712282064271331
+          },
+          {
+            "doc_id": "AP00000794920137060006.txt",
+            "score": 0.1429219554193989
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.14285666493855925
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "EEDRR9715120105020002.txt",
+            "score": 0.8430218696594238
+          },
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.8177790641784668
+          },
+          {
+            "doc_id": "AC1TJAC.txt",
+            "score": 0.7821963429450989
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.7759838104248047
+          },
+          {
+            "doc_id": "adi3767.txt",
+            "score": 0.7715027332305908
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.7708536982536316
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.7691417336463928
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.7685180902481079
+          },
+          {
+            "doc_id": "ERR731004520105130003.txt",
+            "score": 0.768312394618988
+          },
+          {
+            "doc_id": "REsp1583083RS.txt",
+            "score": 0.7661941051483154
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "RR942006420095040028.txt",
+            "score": 0.5017443895339966
+          },
+          {
+            "doc_id": "Ag10105170208398001.txt",
+            "score": 0.37251657247543335
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.35724782943725586
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.35308584570884705
+          },
+          {
+            "doc_id": "AgRgSTJ1.txt",
+            "score": 0.34945255517959595
+          },
+          {
+            "doc_id": "RR474820145230056.txt",
+            "score": 0.34611275792121887
+          },
+          {
+            "doc_id": "AIRR3999520145020086.txt",
+            "score": 0.34525880217552185
+          },
+          {
+            "doc_id": "AC1TCU.txt",
+            "score": 0.336099237203598
+          },
+          {
+            "doc_id": "AC1TJMG.txt",
+            "score": 0.33565348386764526
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.3332967460155487
+          }
+        ]
+      }
+    },
+    {
+      "query": "cabimento de habeas corpus para substituir recurso ordinário constitucional",
+      "relevant_doc_ids": [
+        "HC110260SP.txt"
+      ],
+      "rankings": {
+        "bow": [
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.34074074074074073
+          },
+          {
+            "doc_id": "HC151914AgRES.txt",
+            "score": 0.3192051583970399
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.3138694402395545
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.31128143909275785
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.29978631673683115
+          },
+          {
+            "doc_id": "Port77DF.txt",
+            "score": 0.29333333333333333
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.29252070774246186
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.29196995216705457
+          },
+          {
+            "doc_id": "RR474820145230056.txt",
+            "score": 0.2882636231459838
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.28512995385389794
+          }
+        ],
+        "tfidf": [
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.2954449614140763
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.22752797850494091
+          },
+          {
+            "doc_id": "HC151914AgRES.txt",
+            "score": 0.22361456091078594
+          },
+          {
+            "doc_id": "HC70000845920187000000.txt",
+            "score": 0.17141698702209812
+          },
+          {
+            "doc_id": "HC110260SP.txt",
+            "score": 0.16677057937419834
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.1426393721852212
+          },
+          {
+            "doc_id": "RR474820145230056.txt",
+            "score": 0.13989604456634194
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.11893494686918428
+          },
+          {
+            "doc_id": "RR2574407120025020372.txt",
+            "score": 0.10277137111948433
+          },
+          {
+            "doc_id": "CP32320177080008PA.txt",
+            "score": 0.10088141245606518
+          }
+        ],
+        "static_word2vec": [
+          {
+            "doc_id": "HC418951PR.txt",
+            "score": 0.8123725652694702
+          },
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.7760195732116699
+          },
+          {
+            "doc_id": "HC151914AgRES.txt",
+            "score": 0.7620037198066711
+          },
+          {
+            "doc_id": "AIRR3999520145020086.txt",
+            "score": 0.7603260278701782
+          },
+          {
+            "doc_id": "AIAgRAgI6193ARAGUARIMG.txt",
+            "score": 0.7578801512718201
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.7498039603233337
+          },
+          {
+            "doc_id": "RR474820145230056.txt",
+            "score": 0.7468028664588928
+          },
+          {
+            "doc_id": "AgAIRR11889820145030011.txt",
+            "score": 0.7442595362663269
+          },
+          {
+            "doc_id": "ED1STM.txt",
+            "score": 0.7414807081222534
+          },
+          {
+            "doc_id": "AP00001441420167030203.txt",
+            "score": 0.7396036386489868
+          }
+        ],
+        "contextual": [
+          {
+            "doc_id": "HC340624SP.txt",
+            "score": 0.4852646291255951
+          },
+          {
+            "doc_id": "AIRR15708820115050222.txt",
+            "score": 0.4759637415409088
+          },
+          {
+            "doc_id": "AgRgSTJ2.txt",
+            "score": 0.47388756275177
+          },
+          {
+            "doc_id": "ADI2TJDFT.txt",
+            "score": 0.46298059821128845
+          },
+          {
+            "doc_id": "Rcl3495STJ.txt",
+            "score": 0.4608297646045685
+          },
+          {
+            "doc_id": "AgCr10582160008758001.txt",
+            "score": 0.459479421377182
+          },
+          {
+            "doc_id": "TSTRR16037920105200001.txt",
+            "score": 0.4478163719177246
+          },
+          {
+            "doc_id": "Lei11788.txt",
+            "score": 0.44301366806030273
+          },
+          {
+            "doc_id": "EDRR1TST.txt",
+            "score": 0.4422631859779358
+          },
+          {
+            "doc_id": "DespSEPLAGDF.txt",
+            "score": 0.4279511570930481
+          }
+        ]
+      }
+    }
+  ]
+}

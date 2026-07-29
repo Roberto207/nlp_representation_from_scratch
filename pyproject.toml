@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nlp_representation_from_scratch"
+version = "0.1.0"
+description = "Tokenizacao BPE e self-attention implementados do zero em numpy, e comparacao medida de 4 geracoes de representacao de texto (BoW, TF-IDF, embedding estatico, embedding contextual) sobre um corpus juridico real"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

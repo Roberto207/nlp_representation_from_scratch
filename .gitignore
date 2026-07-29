@@ -1,0 +1,22 @@
+# Environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Large downloaded/trained artifacts — regenerated via scripts/, not versioned
+models/word2vec/
+models/nilc/
+
+# Notebooks/scratch used only while developing, not the shipped project
+notebooks/scratch/
+.ipynb_checkpoints/
+
+# Material de estudo pessoal, não é documentação do projeto
+explicacao_profunda.md
+
+# OS
+.DS_Store

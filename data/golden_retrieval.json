@@ -1,0 +1,90 @@
+[
+  {
+    "query": "indenização do seguro obrigatório DPVAT por invalidez permanente do segurado",
+    "relevant_doc_ids": ["AC1TJMG.txt"]
+  },
+  {
+    "query": "obrigatoriedade de participação do Ministério Público em processo que envolve pessoa incapaz",
+    "relevant_doc_ids": ["AC2.txt"]
+  },
+  {
+    "query": "inconstitucionalidade de norma distrital sobre ocupação de área pública por vício de competência",
+    "relevant_doc_ids": ["ADI2TJDFT.txt"]
+  },
+  {
+    "query": "competência exclusiva do governador para propor lei que altera remuneração de servidores",
+    "relevant_doc_ids": ["adi3767.txt"]
+  },
+  {
+    "query": "interrupção e religamento do fornecimento de água por concessionária de serviço público",
+    "relevant_doc_ids": ["Ag10000170733596001.txt"]
+  },
+  {
+    "query": "manutenção de medidas protetivas de urgência em caso de violência contra a mulher",
+    "relevant_doc_ids": ["Ag10105170208398001.txt", "AgCr10582160008758001.txt", "HC340624SP.txt", "lei11340.txt"]
+  },
+  {
+    "query": "valor da indenização por dano moral decorrente de inscrição indevida em cadastro de inadimplentes",
+    "relevant_doc_ids": ["AgRgSTJ1.txt"]
+  },
+  {
+    "query": "competência da justiça federal para julgar crime de associação para o tráfico internacional de drogas",
+    "relevant_doc_ids": ["AgRgSTJ2.txt"]
+  },
+  {
+    "query": "veiculação de propaganda partidária em rádio e televisão fora do prazo permitido",
+    "relevant_doc_ids": ["EDAgRgTSE2.txt"]
+  },
+  {
+    "query": "responsabilidade subsidiária de ente público por débitos trabalhistas de empresa terceirizada",
+    "relevant_doc_ids": ["AIRR15708820115050222.txt", "airr801422012.txt"]
+  },
+  {
+    "query": "crime de deserção cometido por militar e prescrição da pretensão punitiva",
+    "relevant_doc_ids": ["AP00000794920137060006.txt", "AP00001441420167030203.txt", "HC70000845920187000000.txt"]
+  },
+  {
+    "query": "apresentação de documentos falsos para receber auxílio transporte militar",
+    "relevant_doc_ids": ["AP00001415620157010201.txt"]
+  },
+  {
+    "query": "cessão de servidor público para exercer cargo em outro órgão do governo",
+    "relevant_doc_ids": ["DespSEPLAGDF.txt"]
+  },
+  {
+    "query": "execução de multa diária por descumprimento de obrigação de fazer determinada em sentença",
+    "relevant_doc_ids": ["ED1TJAC.txt"]
+  },
+  {
+    "query": "cláusula de rescisão de contrato de estágio de estudante",
+    "relevant_doc_ids": ["Lei11788.txt"]
+  },
+  {
+    "query": "abertura de créditos suplementares no orçamento do governo do Distrito Federal",
+    "relevant_doc_ids": ["LoaDF2018.txt"]
+  },
+  {
+    "query": "reclamação por descumprimento de decisão do Conselho da Justiça Federal",
+    "relevant_doc_ids": ["Rcl3495STJ.txt"]
+  },
+  {
+    "query": "restrição legal à propaganda de bebida alcoólica com alto teor alcoólico",
+    "relevant_doc_ids": ["REsp1583083RS.txt"]
+  },
+  {
+    "query": "pagamento de adicional de insalubridade e horas gastas no trajeto até o trabalho",
+    "relevant_doc_ids": ["RR474820145230056.txt"]
+  },
+  {
+    "query": "tomada de contas especial de recursos públicos repassados por convênio cultural",
+    "relevant_doc_ids": ["TCU4687.txt"]
+  },
+  {
+    "query": "diferenças na complementação de aposentadoria de ex-ferroviário e competência para julgar",
+    "relevant_doc_ids": ["EEDRR9715120105020002.txt", "RR942006420095040028.txt"]
+  },
+  {
+    "query": "cabimento de habeas corpus para substituir recurso ordinário constitucional",
+    "relevant_doc_ids": ["HC110260SP.txt"]
+  }
+]
